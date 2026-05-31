@@ -22,7 +22,7 @@ phases:
       - echo "Current directory:" $(pwd)
       - echo "Node version:" $(node --version)
       - echo "NPM version:" $(npm --version)
-      - export APP_VERSION="${CODEBUILD_RESOLVED_SOURCE_VERSION:0:7}-$(date +%Y%m%d-%H%M%S)"
+      - export APP_VERSION="v1.0-$(date +%Y%m%d-%H%M%S)"
       - echo "Building version $APP_VERSION"
       
   build:
