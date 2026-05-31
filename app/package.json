@@ -1,0 +1,19 @@
+{
+  "name": "cicd-platform-demo",
+  "version": "1.0.0",
+  "description": "Intelligent CI/CD Deployment & Rollback Platform Demo Application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  },
+  "keywords": ["cicd", "aws", "deployment", "rollback"],
+  "author": "Cloud Computing Student",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
